@@ -1,0 +1,38 @@
+{
+  "name": "@anubhavtyagi27/json-file-preview",
+  "displayName": "JSON File Preview",
+  "description": "Read files into JSON strings with an editable file picker and rendered Markdown preview",
+  "author": "Anubhav Tyagi",
+  "license": "MIT",
+  "homepage": "https://github.com/anubhavtyagi27/yaak-plugin-json-file-preview",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anubhavtyagi27/yaak-plugin-json-file-preview.git"
+  },
+  "keywords": [
+    "yaak",
+    "yaak-plugin",
+    "json",
+    "file",
+    "markdown",
+    "template-function"
+  ],
+  "version": "0.0.1",
+  "main": "build/index.js",
+  "files": [
+    "build/index.js"
+  ],
+  "scripts": {
+    "build": "yaak plugin build",
+    "dev": "yaak plugin dev",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "dependencies": {
+    "@yaakapp/api": "^0.7.0"
+  }
+}
